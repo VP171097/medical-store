@@ -1,1 +1,1 @@
-The public website, built from the private medical-store-sites repository. Do not edit files here: each update replaces them.
+This site has moved to https://vp171097.github.io/. These pages only forward old links.
